@@ -1,60 +1,57 @@
-# Final Exam Presentations - Fall 2026
+# Final Exam Presentations: Fall 2026
+
+## There Is No Final Exam
+
+There's no final exam in this course, so there's nothing to study for. RIT gives every class a time slot during finals week, and we use ours for an optional Project 3 showcase.
+
+---
 
 ## When & Where
 
-- **Date:** *TBD* — during the final exam period (Dec 9, 10, 11, 14, 15, 16)
-- **Time:** *TBD* — posted once the registrar finalizes exam slots
-- **Room:** GOL-2435 (our regular classroom)
+- **Date:** Tuesday, December 15
+- **Time:** 10:45 AM to 1:15 PM
+- **Where:** Zoom. A lot of you head home as soon as classes end, so join from wherever you are. The Zoom link is in the myCourses announcement and on Slack.
 
 ---
 
 ## What This Is
 
-An **optional** in-person presentation slot during our scheduled final exam period. Project 3 itself isn't due until the end of finals week, so this isn't a deadline - it's a chance to show your app off, get a small bonus, and see what your classmates built.
+An **optional** showcase. Project 3 is due Thursday, December 10, so by the 15th you're showing finished work. Come show your app off, get a small bonus, and see what your classmates built. If you don't come, you lose nothing.
+
+It's also good practice talking about your own work, which you'll do a lot of in interviews and on teams.
 
 ---
 
 ## Heads-Up Form
 
-If you're thinking about coming, please fill out this short form so I can plan — especially if you'd like me to run your code on my machine or play your video in the room:
+If you're thinking about presenting, please fill out the short heads-up form by **Monday, December 14** so I can plan an order. The link is in the myCourses announcement and on Slack.
 
-*RSVP form link: **TBD**, posted once the exam slot is confirmed.*
-
-You can still show up without filling it out — but a heads-up makes things smoother.
+You can still show up without filling it out, but a heads-up makes things smoother.
 
 ---
 
 ## The Bonus
 
-Show up and present and you earn **3 bonus points** that can be applied to **any one project** of your choice (Project 1, 2, or 3).
-
-Your app does not need to be finished. It just needs to be in a state you can demonstrate and talk through.
+Present and you earn **3 bonus points** that can be applied to **any one project** of your choice (Project 1, 2, or 3).
 
 ---
 
 ## How to Demo (Pick One)
 
-You're responsible for getting your app onto a screen the room can see. Three options:
-
-1. **Bring your laptop.** Plug into the projector and run your app live (emulator, web build, or connected device).
-2. **Submit code via the Project 3 dropbox.** Drop your code there at least 24 hours before the session so I can build it on my machine. You can submit an in-progress version for the demo and resubmit your finished version by the Project 3 deadline — I won't start grading until after that. (You can also email me a GitHub repo link if you prefer.)
-3. **Show your project video.** Submit the URL via the heads-up form, or send it to me via Slack or email before class. If your video isn't quite done, that's fine - just send the latest version.
+1. **Share your screen and run your app live:** emulator, web build, or a phone mirrored to your screen.
+2. **Share your screen and play your project video.**
+3. **Can't share your screen?** Put your video link in the heads-up form, or send it to me on Slack or by email before the session, and I'll play it.
 
 ---
 
 ## Format
 
-- Brief, informal demos - a few minutes each, no slides required
-- Show the app, walk through what you built, what worked, what was tricky
-- Q&A from anyone in the room
+- Brief, informal demos: a few minutes each, no slides required
+- Show the app, walk through what you built, what worked, and what was tricky
+- Questions from anyone on the call
 
 ---
 
 ## Reminder
 
-This bonus does **not** change Project 3 deliverables or the due date. Your final submission (app + documentation + video) is still due via MyCourses at the Project 3 deadline, whether or not you present.
-
-
----
-
-> **Instructor TODO (2026-08-09):** confirm the exam slot date/time with the registrar, then fill the three *TBD*s above and create a new RSVP form. The Spring 2026 form link was removed so nobody submits to a stale form.
+This bonus does **not** change Project 3 deliverables or the due date. Your final submission (app + documentation + video) is due **Thursday, December 10 at 11:59 PM**, whether or not you present.

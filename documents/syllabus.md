@@ -104,7 +104,7 @@ The course is a higher-level programming course, it is expected that you will ha
 
 ### Final Exam Week
 
-During the Final Exam period (Dec. 9, 10, 11, 14, 15, 16) there will likely be a scheduled activity either in person or on Zoom. Project 3 is due during this period. We will talk about this in class as the semester progresses. Our scheduled time is **TBD** (will be posted once finalized).
+There is no final exam in this course. Our scheduled final exam slot is **Tuesday, December 15, 10:45 AM to 1:15 PM**, and we use it for an optional Project 3 showcase on Zoom. Present your app and you earn 3 bonus points toward any one project. If you skip it, you lose nothing. Project 3 itself is due Thursday, December 10. Details: [Final Exam Presentations](final-exam-presentations.md).
 
 ---
 
