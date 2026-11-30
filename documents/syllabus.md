@@ -104,7 +104,7 @@ The course is a higher-level programming course, it is expected that you will ha
 
 ### Final Exam Week
 
-There is no final exam in this course. Our scheduled final exam slot is **Tuesday, December 15, 10:45 AM to 1:15 PM**, and we use it for an optional Project 3 showcase on Zoom. Present your app and you earn 3 bonus points toward any one project. If you skip it, you lose nothing. Project 3 itself is due Thursday, December 10. Details: [Final Exam Presentations](final-exam-presentations.md).
+There is no final exam in this course. Our scheduled final exam slot is **Tuesday, December 15, 10:45 AM to 1:15 PM**, and we use it for an optional Project 3 showcase on Zoom. Present your app and you earn 3 bonus points toward any one project. If you skip it, you lose nothing. Project 3 itself is due Monday, December 14, and can't be accepted late. Details: [Final Exam Presentations](final-exam-presentations.md).
 
 ---
 
@@ -303,6 +303,8 @@ Grades will be rounded up at .5 or higher (e.g., 89.5 becomes 90, but 89.4 stays
 ### Late Project & Homework Policy
 
 Assignments completed or turned in after their due date will not be accepted for credit without PRIOR approval. **If you need an extension, request it before the due date.** Extensions are usually granted if you communicate proactively.
+
+**The exception is the Project 3 final submission.** It's due at the very end of the semester, right before final grades are due, so it can't be accepted late.
 
 There are three ways to reach the request form. Use whichever is fastest:
 

@@ -330,7 +330,7 @@ Multi-platform development focused on Flutter/Dart, progressing from foundationa
 ## Finals Week: Dec 9-11, 14-16
 **No final exam.** Our exam slot is **Tue Dec 15, 10:45 AM-1:15 PM, on Zoom**.
 
-- **Project 3 Final App, Documentation & Video:** due Thu Dec 10, 11:59 PM
+- **Project 3 Final App, Documentation & Video:** due **Mon Dec 14, 11:59 PM**, no late submissions
 - **Optional Project 3 showcase (Tue Dec 15):** quick demos on Zoom, 3 bonus points toward any one project. Details: [Final Exam Presentations](documents/final-exam-presentations.md)
 
 ---

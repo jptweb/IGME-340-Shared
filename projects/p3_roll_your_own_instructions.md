@@ -227,8 +227,8 @@ During final exam week, you will present your project in a brief video demo.
   - Resources utilized (libraries, tutorials, etc.), if any
 - **Audio:** Ideally include a voice-over explanation. If you prefer not to do voice-over, you can upload a separate text description to the dropbox.
 
-### Final Exam Viewing:
-We may watch the videos together as a class during the final exam period. Details will be announced later in the semester.
+### Final Exam Showcase (optional):
+There's no final exam. During our final exam slot (Tuesday, December 15, on Zoom) you can optionally present your project or play your video for bonus points. Details: [Final Exam Presentations](../documents/final-exam-presentations.md).
 
 ---
 
