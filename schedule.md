@@ -1,30 +1,19 @@
-# IGME-340 Fall 2026 (2261) — Complete Course Roadmap
+# IGME-340 Fall 2026: Course Schedule
 
-> **This is the live Fall 2026 (2261) schedule.** The Spring 2026 version is archived at
-> `../archives/spring-2026/schedule.md`.
+## Course Overview
+Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundational skills, and Weeks 6-15 are project-based. We focus on Android so everyone can take part, whatever computer you have. Class meets Tuesday and Thursday.
 
-## Course Overview Summary
-Multi-platform development focused on Flutter/Dart, progressing from foundational skills (Weeks 1-5) to project-based learning (Weeks 6-15). Android-first approach ensuring all students can participate regardless of computer type. Tue/Thu schedule.
+**MyCourses has the official due dates.** If this page and MyCourses ever disagree, go with MyCourses and let me know.
 
 ### Important Dates
-- 08/24: Classes begin (Monday — first 340 class is Tue 08/25)
 - 08/25: First class (Tue, Week 1A)
-- 09/07: Labor Day — Monday, no impact on Tue/Thu schedule
-- 10/12-10/13: October Break — **8A cancelled** (Tue 10/13)
-- 11/25-11/27: Thanksgiving Break — **14B cancelled** (Thu 11/26)
+- 09/07: Labor Day (a Monday, so no effect on our class)
+- 10/12-10/13: October Break, **no class Tue 10/13** (Week 8A)
+- 11/25-11/27: Thanksgiving Break, **no class Thu 11/26** (Week 14B)
 - 12/03: Last 340 class (Thu, Week 15B)
-- 12/07: Last Day of Classes (Mon)
+- 12/07: Last day of classes
 - 12/08: Reading Day
 - 12/09-12/11, 12/14-12/16: Final Exam Period
-
-### Key Differences from Spring 2026 (2255)
-1. **Tue/Thu schedule** instead of Mon/Wed → all dates shift, content unchanged through Week 13.
-2. **8A is cancelled** (October Break, Tue Oct 13), same as Fall 2025. Nothing is lost: Expanded is taught at the end of 7A in every semester, and the [Expanded reference](reference/widgets/expanded-flexible.md) covers the rest.
-3. **14B is cancelled** (Thanksgiving, Thu Nov 26) — content slides forward (see Weeks 14-15).
-4. **15B exists** (no MLK-equivalent loss) → Fall 2026 has a real wrap-up class that Spring 2026 didn't.
-5. **14A is no longer optional** (Fall 2025 made it optional pre-Thanksgiving; not repeating that — class is full enough to use the slot).
-6. **End-of-semester file mapping:** student notes use canonical content names. Calendar slot 15A teaches `14B.md` (Responsive + Publishing), 15B teaches `15A.md` (Polish Packages — final class). MyCourses shows lesson titles like "14B - Responsive..." inside the Week 15 module. See `semester-comparison.md` for the breakout table.
-7. **Weeks 7 and 8 were reordered (Oct 2026).** Advanced TextFields used to come last (8B), after Lab 03 was due, even though Lab 03 needs it. It now comes first (7A), then external data (7B), then Giphy and GridView (8B).
 
 ---
 
@@ -120,7 +109,7 @@ Multi-platform development focused on Flutter/Dart, progressing from foundationa
 - **Communication Patterns:** Showing temporary messages, user feedback
 
 ### [Week 5B](weekly/5B.md): Project 1 Support & Code Organization
-- **Project 1 Support:** Focus shifted to helping with current project needs
+- **Project 1 Support:** Class time aimed at what Project 1 needs
 - **Code Organization:** Extract Method for reducing repetition (DRY principle)
 - **GestureDetector:** Implementing clickable containers for Project 1
 - **Dialog Implementation:** showDialog patterns for Project 1 requirements
@@ -297,32 +286,31 @@ Multi-platform development focused on Flutter/Dart, progressing from foundationa
 **Nov 24 & Nov 26 (🔴)**
 
 ### [Week 14A](weekly/14A.md) (Tuesday): Camera & Image Picker
-**No longer optional** — class is full enough to use the slot, and there's no participation overhead by this point.
 - **image_picker Package:** Taking photos, recording video, selecting from gallery
 - **Android Emulator Setup:** Virtual Scene mode, webcam passthrough, walking around the virtual environment
 - **Platform Configuration:** iOS permissions (Info.plist), Android setup
 - **Course Evaluations:** https://rit.smartevals.com/
 - **Lab Time:** Project 3 work session
 
-### Week 14B (Thursday): 🔴 No class — Thanksgiving (Nov 25-27)
+### Week 14B (Thursday): 🔴 No class, Thanksgiving (Nov 25-27)
 
 ---
 
-## Week 15: Responsive + Final Class (slid content)
+## Week 15: Responsive Design + Final Class
 **Dec 1 & 3**
 
-> **File-naming note:** Calendar slot 15A teaches `14B.md` content (Responsive + Publishing); calendar slot 15B teaches `15A.md` content (Polish Packages). Files keep canonical names — MyCourses shows lesson titles like "14B - Responsive..." inside the Week 15 module. See `semester-comparison.md` Weeks 14-15 Detail.
+> **Finding the notes:** Thanksgiving pushed the last two lessons back one class, so they keep their original file names. Tuesday's notes are [14B](weekly/14B.md) and Thursday's are [15A](weekly/15A.md). MyCourses uses the same names inside the Week 15 module.
 
-### Week 15A (Tuesday) — teaching [`14B.md`](weekly/14B.md) content: Responsive Design & Publishing Overview
-- **Responsive Design:** MediaQuery.sizeOf(), LayoutBuilder — Flutter's equivalents to CSS media queries
+### Week 15A (Tuesday): Responsive Design & Publishing Overview ([notes: 14B](weekly/14B.md))
+- **Responsive Design:** MediaQuery.sizeOf(), LayoutBuilder, Flutter's equivalents to CSS media queries
 - **Publishing Overview:** Brief look at Google Play Store and Apple App Store processes; quick `flutter build web` deploy demo
 - **Lab Time:** Project 3 work session, Q&A
 
-### Week 15B (Thursday) — teaching [`15A.md`](weekly/15A.md) content: Final Class — Polish Packages + Wrap-up
+### Week 15B (Thursday): Final Class, Polish Packages + Wrap-up ([notes: 15A](weekly/15A.md))
 - **Look how far you've come:** brief retrospective
 - **Polish-package tour (drop-in, no architecture changes):** flutter_animate, skeletonizer, lottie, confetti, share_plus
-- **Sample app:** [github.com/jptweb/flutter-polish-sample-app](https://github.com/jptweb/flutter-polish-sample-app) — clone and steal whatever fits Project 3
-- **What's beyond this class:** Riverpod, Bloc, Firebase, testing, CI/CD, crash reporting (search-when-ready list)
+- **Sample app:** [github.com/jptweb/flutter-polish-sample-app](https://github.com/jptweb/flutter-polish-sample-app). Clone it and take whatever fits Project 3.
+- **What's beyond this class:** Riverpod, Bloc, Firebase, testing, CI/CD, crash reporting (a list to search when you're ready)
 - **Final push for Project 3:** open lab time, course evaluations reminder
 
 ---
@@ -367,20 +355,6 @@ WebView, Audio Players, Shared Preferences, URL Launcher, Cached Network Image, 
 ---
 
 ## Project Timeline
-- **Project 1 (Week 4-7):** Design to Spec — Layout and styling focus
-- **Project 2 (Week 8-11):** Web Service Application — API integration and navigation
-- **Project 3 (Week 11-15):** Roll Your Own — Game development or advanced application
-
----
-
-## Open items / decisions still needed before semester start
-
-> Cross-check against [`00-Course-Overview/Fall-2026-Build-Log.md`](../00-Course-Overview/Fall-2026-Build-Log.md), which is the live "what's left" list. This section is schedule-specific.
-
-- [x] ~~Confirm Fall 2026 grade structure~~ **RESOLVED 2026-08-09:** Projects 65 (P1 20 / P2 20 / P3 25), Labs & Exercises 20, Participation 10, Study Guide Quizzes 5. See `00-Course-Overview/assignments.md`.
-- [x] ~~Decide whether 8B's combined Expanded + Advanced TextFields content needs a 2261-specific guide~~ **Superseded 2026-10-05:** Advanced TextFields moved to 7A (guide built from `2255_8b.md`), external data to 7B, Giphy/GridView to 8B. See the build log's "Session swap" checklist.
-- [ ] Decide whether to create stub teaching guides for 14A (newly non-optional), 15A (now teaching `14B.md`), 15B (now teaching `15A.md`) — see CLAUDE.md slim template
-- [ ] Confirm Lab 04 (GIF Finder) rework lands before Fall — see `00-Course-Overview/fall-2026-fixes.md`
-- [ ] Sub-question still open from May 2026: do we want to swap to Responsive-before-Camera ordering? Current draft keeps Camera first; revisit before publishing this schedule
-
-*Fall 2026 (term 2261). Promoted to the live `schedule.md` on 2026-08-09; the Spring 2026 version moved to `archives/spring-2026/schedule.md`. Last updated: 2026-10-05 (Weeks 7-8 reordered).*
+- **Project 1 (Weeks 4-7): Design to Spec.** Layout and styling.
+- **Project 2 (Weeks 8-11): Web Service Application.** API integration and navigation.
+- **Project 3 (Weeks 11-15): Roll Your Own.** A game or an advanced app.
