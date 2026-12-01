@@ -21,7 +21,7 @@ class ResponsiveDemo extends StatelessWidget {
     // TODO (Method 1): get the screen width with MediaQuery, show it in the
     // AppBar, and pick a layout: MobileLayout under 600, TabletLayout otherwise.
     return Scaffold(
-      appBar: AppBar(title: const Text('Responsive Demo')),
+      appBar: AppBar(title: Text('Responsive Demo')),
       body: const MobileLayout(),
     );
   }
