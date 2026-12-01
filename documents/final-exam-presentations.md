@@ -10,7 +10,7 @@ There's no final exam in this course, so there's nothing to study for. RIT gives
 
 - **Date:** Tuesday, December 15
 - **Time:** 10:45 AM to 1:15 PM
-- **Where:** Zoom. A lot of you head home as soon as classes end, so join from wherever you are. The Zoom link is in the myCourses announcement and on Slack.
+- **Where:** Zoom: **[join the meeting](https://rit.zoom.us/j/98639012367)**. A lot of you head home as soon as classes end, so join from wherever you are.
 
 ---
 

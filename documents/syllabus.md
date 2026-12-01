@@ -126,7 +126,7 @@ The [weekly class notes](../weekly/) (1A through 15A/B) are the **chronological 
 
 ### Study Guides — Our Pre-Reading
 
-The [study guides](../study-guides/README.md) are six short modules, each covering a point in the semester where the way you write code changes noticeably: Dart to Flutter, static layouts to stateful ones, local data to web APIs, and so on. Each has a companion video and a short quiz worth a small slice of your grade.
+The [study guides](../study-guides/README.md) are six short modules, each covering a point in the semester where the way you write code changes noticeably: Dart to Flutter, static layouts to stateful ones, local data to web APIs, and so on. Guides 01 through 05 each have a companion video and a short quiz worth a small slice of your grade. Guide 06 is a short reading with no video or quiz.
 
 Read these *before* the class they're tied to. They exist so class time can go to the interesting parts rather than the fundamentals.
 
@@ -406,7 +406,7 @@ Two kinds of work share this category, and both are **strategically front-loaded
 
 ### Study Guide Quizzes (5% of Grade)
 
-**New this semester.** Six short reading modules, each tied to a point in the course where the programming model changes noticeably. Each one has a companion video and a short quiz.
+**New this semester.** Six short reading modules, each tied to a point in the course where the programming model changes noticeably. Guides 01 through 05 each have a companion video and a short quiz, so there are five quizzes in all. Guide 06 is reading only.
 
 **How it works:**
 
@@ -416,7 +416,7 @@ Two kinds of work share this category, and both are **strategically front-loaded
 
 **Deadlines are the night before we start that unit.** That's deliberate. The point is that you walk into class with the mental model already loaded, so we can spend class time on the interesting parts instead of fundamentals. A quiz taken after the class has happened doesn't do that for you.
 
-**Why this is a small percentage:** it's meant to be a nudge, not a hurdle. You get three tries, your best one counts, and the questions follow the reading directly. Missing one won't hurt you. Skipping all six will.
+**Why this is a small percentage:** it's meant to be a nudge, not a hurdle. You get three tries, your best one counts, and the questions follow the reading directly. Missing one won't hurt you. Skipping all five will.
 
 | Guide | Topic | Read before |
 |:---|:---|:---|
