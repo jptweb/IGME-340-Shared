@@ -45,7 +45,7 @@
     - [Study Guide Quizzes (5% of Grade)](#study-guide-quizzes-5-of-grade)
     - [How This Course Flows](#how-this-course-flows)
   - [Academic Integrity](#academic-integrity)
-  - [Generative AI (e.g., ChatGPT)](#generative-ai-eg-chatgpt)
+  - [Using AI](#using-ai)
   - [Additional Important Notes](#additional-important-notes)
     - [Statement of Teaching Philosophy](#statement-of-teaching-philosophy)
     - [Student Support Availability](#student-support-availability)
@@ -194,9 +194,9 @@ To ensure you don't miss important information:
 
 **If you don't hear back within 24 hours, please send me a reminder.** Messages occasionally get buried - a polite nudge is always welcome!
 
-**[Join the workspace: #340-general](https://rit.enterprise.slack.com/messages/C0BRBNUPLFN)** · workspace URL `rit-igme-340-2261.slack.com` · **[DM me](https://rit.enterprise.slack.com/user/@U01BMF3D7T5)**
+**[Open #340-general](https://rit.enterprise.slack.com/messages/C0D2086UPUY)** · **[DM me](https://rit.enterprise.slack.com/user/@U01BMF3D7T5/web)**
 
-Full walkthrough, including SSO login and how the extension-request workflow works: **[Getting Into Slack](slack-setup.md)**. Joining is not a graded assignment this semester, but it is where I answer things fastest.
+How to sign in, on a computer and on your phone: **[Getting Started in Slack](slack-setup.md)**. Joining is not a graded assignment this semester, but it is where I answer things fastest.
 
 ### Email Communication
 
@@ -308,7 +308,7 @@ Assignments completed or turned in after their due date will not be accepted for
 
 There are three ways to reach the request form. Use whichever is fastest:
 
-- Go to the **[#340-extension-request](https://rit.enterprise.slack.com/messages/C0BR963K2S2)** channel in Slack. The workflow is embedded right in the channel, so you can start it there.
+- Go to the **[#340-extension-request](https://rit.enterprise.slack.com/messages/C0D20D5B9ME)** channel in Slack. The workflow is embedded right in the channel, so you can start it there.
 - Search Slack for the workflow by name: **Prof Takats Extension Request**
 - Use the **Need help? Ask early** module on the MyCourses course homepage, which links straight to the channel
 
@@ -445,7 +445,7 @@ Two kinds of work share this category, and both are **strategically front-loaded
 
 As part of the RIT academic community, it is imperative that you maintain the highest standards of academic honesty in this course. This policy outlines our commitment to uphold academic integrity and the consequences of violating it.
 
-- **Cheating**: Engaging in any form of fraudulent or deceptive academic act, including falsification of data and unauthorized possession or use of materials, sources, or tools. See also our Generative AI policy (next section).
+- **Cheating**: Engaging in any form of fraudulent or deceptive academic act, including falsification of data and unauthorized possession or use of materials, sources, or tools. See also [Using AI](#using-ai) (next section).
 - **Collusion**: Inappropriate collaboration with others in work that is meant to be completed individually.
 - **Plagiarism**: Representing the ideas of others as your own without proper attribution.
 - **Duplicate Submission**: Submitting work in this course that you have previously submitted in this course or another, without prior approval. Importantly, if you have previously taken this course and are retaking it (whether due to a withdrawal or to improve a grade), all submitted work must be original and created anew for this semester. Resubmitting past work, even your own, without explicit permission is not allowed and will be treated as a breach of academic integrity.
@@ -456,17 +456,36 @@ For full details on the policy and your responsibilities within it, please visit
 
 ---
 
-## Generative AI (e.g., ChatGPT)
+<a id="generative-ai-eg-chatgpt"></a>
 
-**The key rule: Disclosure is required.** If AI is used to write any code and you don't disclose it, this is a breach of academic integrity policy.
+## Using AI
 
-**Using AI to learn:** You may use AI tools to look up concepts you don't know how to implement - this is similar to searching documentation or Stack Overflow. However, you must always disclose AI usage in your submission, describing how and to what extent it was used.
+**You never have to use AI in this class.** Nothing requires it, and every assignment can be done without it. If you're not interested, ignore the AI notes. It won't cost you any points.
 
-**Projects 1 & 2:** Focus on demonstrating that YOU understand the fundamentals. AI-generated code without genuine understanding defeats the purpose of these skill-building assignments.
+**If you do want to use it,** the rules open up as the semester goes on:
 
-**Project 3:** AI usage is permitted more liberally, as long as it's documented. By this point you should have the fundamentals down and can use AI as a productivity tool.
+| | What's allowed |
+|---|---|
+| **Labs, Dart exercises, and class repos** | Your code, typed by you. AI can explain a concept or help you make sense of an error message |
+| **Project 1** | **No AI on your code,** not to write it and not to fix it. This is where you build the muscle memory for Flutter layouts, and the rest of the course depends on it |
+| **Project 2** | AI can help you plan, debug, and review. It can't write the code for you |
+| **Project 3** | AI can write code, including agentic tools like Claude Code or Cursor, with the guardrails below |
 
-**Verification:** I reserve the right to ask you to come to office hours and explain advanced concepts that appear in your homework. If you can't explain code you submitted, that's a problem. You must show that you understand what you've turned in.
+Asking it to explain a concept is always fine, the same way you'd look something up in the Flutter docs. If you aren't sure whether something is okay, ask me first.
+
+**The guardrails for Project 3.** By then you should know enough to judge what these tools give you. If you use them:
+
+- Say so in your proposal, and again in your documentation: which tools, for which parts, and how much
+- Make the design decisions yourself, and be ready to explain them
+- Understand all of the code you turn in. "The AI did it that way" isn't an explanation
+
+**If AI wrote or fixed any code you turn in, say so.** This is the most important rule. When you submit, name the tool and say in a sentence or two what you used it for. For example: "I wrote the search screen myself, then used ChatGPT to find out why my list wouldn't scroll."
+
+Telling me also protects you. Disclosing it doesn't make it okay if the assignment said not to use AI, but a low score is better than a zero.
+
+**If you don't say so, I report it.** Undisclosed AI use is a breach of RIT's [Student Academic Integrity Policy](https://www.rit.edu/policies/d080). I file it in RIT's academic integrity system, which notifies the dean's office, and the penalty can be a zero on the assignment or an F in the course. There's no free warning first.
+
+**I may ask you to explain code you submitted.** If you can't explain it, that's a problem.
 
 ---
 

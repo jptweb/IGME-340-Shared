@@ -1,6 +1,6 @@
 # Study Guide 02: Dart to Flutter
 
-**Read before:** Week 2A (your first full Flutter session)
+**Read before:** our first Week 2 class (your first full Flutter session)
 
 ---
 
@@ -32,7 +32,7 @@ The video for this guide walks through building a minimal Flutter app from scrat
 
 It is a build-along because watching an app come together from an empty file is something a diagram cannot really give you. Having it on video also means you can come back to it later, or catch up if your setup was fighting you during class. It is not a re-recording of a class session.
 
-> **No Flutter install yet? Use DartPad instead.** Lab 00 is not due until Sep 6, so you are not expected to have a working environment for this guide. Go to [DartPad](https://dartpad.dev), click **Create**, and pick the **Flutter snippet** template. Everything below works there in your browser. The video does exactly this for its first few minutes before switching over to VS Code.
+> **No Flutter install yet? Use DartPad instead.** Lab 00 is not due until the end of Week 2, so you are not expected to have a working environment for this guide. Go to [DartPad](https://dartpad.dev), click **Create**, and pick the **Flutter snippet** template. Everything below works there in your browser. The video does exactly this for its first few minutes before switching over to VS Code.
 
 ### Step 1 — The starting point
 
@@ -141,7 +141,7 @@ If you're on a lab machine or setting up a new computer, also check:
 
 ## Check Yourself
 
-Before Week 2A, you should be able to answer these:
+Before our first Week 2 class, you should be able to answer these:
 
 1. What does a `Widget` do in Flutter? How is it different from a function call?
 2. `Column` and `Row` are both layout widgets — what's the difference in how they arrange their children?

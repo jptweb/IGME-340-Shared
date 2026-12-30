@@ -16,6 +16,8 @@
 ## I. Overview
 Application developers commonly work in a team with others such as Content Strategists, User Experience designers, and Graphic Artists.  For this project, you are being asked to create this application based on a mockup animation.  Your Goal is to use Flutter to make the animation a reality.
 
+**No AI on your code for this one,** not to write it and not to fix it. This is where you build the muscle memory for Flutter layouts, and Projects 2 and 3 depend on it. Asking it to explain a concept is fine. The full policy is in the [syllabus](../documents/syllabus.md#using-ai).
+
 ## II. Requirements
 You are to recreate this application:
 

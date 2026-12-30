@@ -27,7 +27,7 @@ If you used GitHub Classroom in another course, this will feel almost identical.
 > the calendar falls. The **ratio** stays the same: you can drop a small
 > handful (about 15%), and completing every delivered assignment earns a bonus.
 
-For Fall 2026:
+This semester:
 
 - **Total repo count:** confirmed early in the semester once the schedule settles
 - **Drop the lowest few** (roughly 15%) to receive full participation credit

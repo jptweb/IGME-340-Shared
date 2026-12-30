@@ -301,8 +301,8 @@ class Goomba extends Monster {
 
 **This guide has two graded pieces attached to it.**
 
-- **The sg01 quiz** in MyCourses, due **Fri Aug 28**. Multiple choice, auto-graded, and **you get 3 attempts, with your highest score counting**. It's a small slice of your grade and it's designed to be passable, not to catch you out. A few questions ask you to paste a snippet into DartPad, run it, and report what printed, so keep a tab open.
-- **The [Dart Exercises](../exercises/README.md)**, Core sections, bundled and due **Wed Sep 9**. Hands-on DartPad work, graded on completion.
+- **The sg01 quiz** in MyCourses, due **at the end of Week 1**. Multiple choice, auto-graded, and **you get 3 attempts, with your highest score counting**. It's a small slice of your grade and it's designed to be passable, not to catch you out. A few questions ask you to paste a snippet into DartPad, run it, and report what printed, so keep a tab open.
+- **The [Dart Exercises](../exercises/README.md)**, Core sections, bundled and due **in Week 3**. Hands-on DartPad work, graded on completion.
 
 The division of labor: this guide explains, the quiz checks you understood it, the exercises make you type it.
 
@@ -342,7 +342,7 @@ void main() {
 If you see output on the right, you're ready.
 
 **What's coming up:**
-- **Lab 00** (Flutter + VS Code install) — **due before Week 2A**, because that's the first hands-on Flutter class. Separate from Dart; instructions are in the lab itself.
+- **Lab 00** (Flutter + VS Code install) — **due at the end of Week 2.** Try to have it working before our first Week 2 class, because that's the first hands-on Flutter class. Separate from Dart; instructions are in the lab itself.
 - **Exercises 1–3** (Variables/Types/Null, Lists, Maps) — uses Sections II and III above
 - **Exercises 4–6** (Functions, Classes, Inheritance) — uses Sections IV and V above
 

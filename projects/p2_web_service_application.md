@@ -253,7 +253,7 @@ A check-in partway through, so I can catch problems while there's still time to 
     - what works so far, and what doesn't yet
     - what you're stuck on, if anything
     - what you'll do between now and the final
-    - AI tools used and what for, or "None" (see [Generative AI](../documents/syllabus.md#generative-ai-eg-chatgpt) in the syllabus)
+    - AI tools used and what for, or "None" (see [Using AI](../documents/syllabus.md#using-ai) in the syllabus)
 
 ### How the Prototype Is Graded
 With a small rubric, *Prototype Check*: does it run, and does the core work. A missing reflection costs 2 of the 10 points. The full Project 2 rubric is linked at the top of the Prototype App dropbox so you can see what the final is graded on. A 10/10 on the prototype means you're on track. It doesn't mean the final is headed for 100.
@@ -271,7 +271,7 @@ Keep it short, about a page, with your repo's link at the top. This is what I re
 
 1. **How to Use Your App:** a quick walkthrough. What should I search for, what do the controls do, and is there anything I should try?
 2. **How You Met the Requirements:** where your 3 controls are, what you save with shared_preferences, and anything extra you want me to notice, including any bonus items.
-3. **AI Tools Used:** which ones and what for (see [Generative AI](../documents/syllabus.md#generative-ai-eg-chatgpt) in the syllabus). If you didn't use any, write "None." This section is required either way.
+3. **AI Tools Used:** which ones and what for (see [Using AI](../documents/syllabus.md#using-ai) in the syllabus). If you didn't use any, write "None." This section is required either way.
 
 ### How the Final Is Graded
 The grading rubric for this project is visible in MyCourses. You should look it over carefully. Find it by going to the "Assignments" section and clicking through to the "Project 2 Final App" dropbox. It follows the requirements in [Section III](#iii-requirements) closely.
