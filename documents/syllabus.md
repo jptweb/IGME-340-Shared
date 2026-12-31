@@ -1,5 +1,5 @@
 # IGME-340 Course Syllabus
-## Multi-platform Media App Development - Fall 2026 (2261)
+## Multi-platform Media App Development - Spring 2027 (2265)
 
 | | |
 |----:|:----|
@@ -7,19 +7,19 @@
 | **Office:** | GOL-2527 |
 | **Email:** | jxtadm@rit.edu |
 | **Office Hours:** | Latest office hour info: [https://people.rit.edu/~jxtadm/](https://people.rit.edu/~jxtadm/) You may also book virtual Zoom hours there. |
-| **Logistics:** | Section 01 (CRN 14694). Meets in **GOL 2435**, **Tue & Thu 11:00 AM - 12:15 PM**. |
+| **Logistics:** | Section 01 (CRN 55682). Meets in **GOL 2570**, **Mon & Wed 3:00 PM - 4:15 PM**. |
 
 ---
 
 ## Table of Contents
 
 - [IGME-340 Course Syllabus](#igme-340-course-syllabus)
-  - [Multi-platform Media App Development - Fall 2026 (2261)](#multi-platform-media-app-development---fall-2026-2261)
+  - [Multi-platform Media App Development - Spring 2027 (2265)](#multi-platform-media-app-development---spring-2027-2265)
   - [Table of Contents](#table-of-contents)
   - [Syllabus as Course Agreement](#syllabus-as-course-agreement)
   - [Course Catalog Description](#course-catalog-description)
   - [Prerequisites](#prerequisites)
-  - [Important RIT Dates \& Deadlines (Fall 2026)](#important-rit-dates--deadlines-fall-2026)
+  - [Important RIT Dates \& Deadlines (Spring 2027)](#important-rit-dates--deadlines-spring-2027)
     - [Final Exam Week](#final-exam-week)
   - [Required Textbook](#required-textbook)
     - [Study Guides — Our Pre-Reading](#study-guides--our-pre-reading)
@@ -36,7 +36,7 @@
     - [Software](#software)
   - [Attendance \& On-time Arrival](#attendance--on-time-arrival)
   - [Grading \& Assessment](#grading--assessment)
-    - [Late Project \& Homework Policy](#late-project--homework-policy)
+    - [Late Work \& Extensions](#late-work--extensions)
     - [Policy on Incomplete Grades](#policy-on-incomplete-grades)
   - [Course Elements Explored](#course-elements-explored)
     - [Projects (65% of Grade)](#projects-65-of-grade)
@@ -86,25 +86,24 @@ The course is a higher-level programming course, it is expected that you will ha
 
 ---
 
-## Important RIT Dates & Deadlines (Fall 2026)
+## Important RIT Dates & Deadlines (Spring 2027)
 
 | Date | Event |
 |:-----|:------|
-| August 24, 2026 (Monday) | Day, evening, and online classes begin |
-| *TBD* | Last day of Add/Drop period |
-| September 7 (Monday) | Labor Day - No Classes |
-| October 12-13 (Mon-Tue) | October Break - No Classes |
-| *TBD* | Last day to drop from classes with a grade of "W" |
-| November 25-27 (Wed-Fri) | Thanksgiving Break - No Classes |
-| December 7 (Monday) | Last day of classes |
-| December 8 (Tuesday) | Reading Day |
-| Dec. 9, 10, 11, 14, 15, 16 | Exam Period (see section below) |
+| January 11, 2027 (Monday) | Day, evening, and online classes begin |
+| January 18 (Monday) | Martin Luther King Jr. Day - No Classes |
+| January 19 (Tuesday) | Last day of Add/Drop period |
+| March 8-12 (Mon-Fri) | Spring Break - No Classes |
+| April 2 (Friday) | Last day to drop from classes with a grade of "W" |
+| April 26 (Monday) | Last day of classes |
+| April 27 (Tuesday) | Reading Day |
+| Apr. 28, 29, 30, May 3, 4, 5 | Exam Period (see section below) |
 
-**Classes we lose to breaks:** this section meets Tue/Thu, so we lose **two** sessions: **Tuesday Oct 13** (October Break) and **Thursday Nov 26** (Thanksgiving). Our last class is **Thursday Dec 3**.
+**Classes we lose to breaks:** just **Monday, January 18** (MLK Day), plus the week of Spring Break. Our last class is **Monday, April 26**.
 
 ### Final Exam Week
 
-There is no final exam in this course. Our scheduled final exam slot is **Tuesday, December 15, 10:45 AM to 1:15 PM**, and we use it for an optional Project 3 showcase on Zoom. Present your app and you earn 3 bonus points toward any one project. If you skip it, you lose nothing. Project 3 itself is due Monday, December 14, and can't be accepted late. Details: [Final Exam Presentations](final-exam-presentations.md).
+There is no final exam in this course. Our scheduled final exam slot is **Friday, April 30, 1:30 PM to 4:00 PM**, and we use it for an optional Project 3 showcase. Present your app and you earn 3 bonus points toward any one project. If you skip it, you lose nothing. Project 3 itself is due Thursday, April 29, and can't be accepted late. Details: [Final Exam Presentations](final-exam-presentations.md).
 
 ---
 
@@ -244,7 +243,7 @@ I will use mass emails for urgent updates and important changes. While I'll TRY 
 
 **If your computer can't run Android Studio** (too slow, not enough storage, etc.), you have options:
 
-1. **Classroom Lab Machines**: GOL 2435 has machines with Android Studio. We'll get Flutter working on these early in the semester - it persists all semester.
+1. **Classroom Lab Machines**: Our classroom, GOL 2570, has machines with Android Studio. We'll get Flutter working on these early in the semester - it persists all semester.
 2. **GCCIS Open Labs**: Other GCCIS lab machines also have Android Studio. You may need to install the Flutter VS Code extension and SDK when using a different machine (still verifying this), but once you get the hang of it, the setup takes about 10 minutes.
 3. **Chrome Fallback**: For the first few weeks, you can develop targeting Chrome instead of Android. This works on slower machines.
 4. **Virtual Machine** (emergency option): I can set you up on rles.rit.edu if needed - has storage space but is slow and can't run Android Studio.
@@ -279,7 +278,7 @@ Attendance is mandatory. Lectures will start promptly at the beginning of class,
 | **Projects** (3 total) | **65%** |
 | **Labs & Exercises** | **20%** |
 | **GitHub Participation** | **10%** |
-| **Study Guide Quizzes** | **5%** |
+| **Study Guide Quizzes** (lowest dropped) | **5%** |
 
 Each category is detailed in [Course Elements Explored](#course-elements-explored) below.
 
@@ -300,19 +299,59 @@ Each category is detailed in [Course Elements Explored](#course-elements-explore
 
 Grades will be rounded up at .5 or higher (e.g., 89.5 becomes 90, but 89.4 stays 89).
 
-### Late Project & Homework Policy
+### Late Work & Extensions
 
-Assignments completed or turned in after their due date will not be accepted for credit without PRIOR approval. **If you need an extension, request it before the due date.** Extensions are usually granted if you communicate proactively.
+Things come up. I would rather give you an extra day or two than have you rush something you aren't happy with.
 
-**The exception is the Project 3 final submission.** It's due at the very end of the semester, right before final grades are due, so it can't be accepted late.
+| Kind of work | If it's late |
+|:---|:---|
+| **Labs, exercises, and projects** | Request an extension before the deadline, or lose 10% per day for up to 4 days |
+| **Study guide quizzes** | They close at the deadline, but I drop your lowest one. The first one stays open |
+| **GitHub participation** | Due before the next class. You can [miss a few](#github-participation-10-of-grade) without losing credit |
+| **Project 3 final app, documentation, and video** | Not accepted, because final grades are due right after |
 
-There are three ways to reach the request form. Use whichever is fastest:
+For labs, exercises, and projects, there are two parts: asking ahead, and what happens if you don't.
 
-- Go to the **[#340-extension-request](https://rit.enterprise.slack.com/messages/C0D20D5B9ME)** channel in Slack. The workflow is embedded right in the channel, so you can start it there.
-- Search Slack for the workflow by name: **Prof Takats Extension Request**
-- Use the **Need help? Ask early** module on the MyCourses course homepage, which links straight to the channel
+#### 1. Ask ahead: request an extension
 
-If you are having an emergency, reach out to me via Slack DM as soon as possible. I realize things come up. It is just important that we discuss it in advance, and not on the day the work is due.
+If you can see a deadline is going to be tight, ask before it arrives. That is what the extension request is for. Seeing a crunch coming and planning around it is a skill, and I'd rather reward it than punish it.
+
+- Use the **Prof Takats Extension Request** workflow in Slack. It's in the **[#340-extension-request](https://rit.enterprise.slack.com/messages/C0D20D5B9ME)** channel, or search Slack for the name. The **Need Help? Ask Early** list on the myCourses homepage links to it too.
+- Submit it **before the deadline**.
+- It asks what you have done so far and how much more time you need. Most requests are for a day or two, and I approve most of them.
+- An extension can run up to 4 days past the original deadline. If you need more than that, something bigger is going on. Send me a DM and we'll work it out.
+- A DM, a hallway conversation, or a mention on your way out of class doesn't count as a request. I'll point you back to the workflow, because it gives us both a record of what we agreed to.
+
+If you're filing these regularly, I'll ask to talk. That's not a warning. Once someone needs a third or fourth extension, there's usually something bigger going on, and there are better ways I can help than moving one due date at a time.
+
+#### 2. No extension: the late penalty
+
+If you miss a deadline without an approved extension, you can still turn the work in, for less credit:
+
+| Submitted | Points taken off |
+|:---|:---|
+| Within 1 hour of the deadline | None (grace period) |
+| Up to 1 day late | 10% |
+| Up to 2 days late | 20% |
+| Up to 3 days late | 30% |
+| Up to 4 days late | 40% |
+| More than 4 days late | Dropbox is closed, no credit |
+
+- The penalty is a percentage of the assignment's total points. On a 100-point project, an 85 turned in one day late becomes a 75.
+- The grace hour is there for upload trouble and slow Wi-Fi. Don't plan around it.
+- The dropbox closes 4 days after the original deadline. After that, the work can't be submitted.
+
+**If you miss your extended date,** the extension no longer counts, and the penalty is counted from the *original* deadline. For example, if you got a 2-day extension and submit 3 days after the original deadline, you lose 30%. The 1-hour grace period applies to your new date too.
+
+#### Study guide quizzes
+
+These are due the night before a class because they get you ready for it, so they close at the deadline and can't be taken late. Everybody has a busy week, so I drop your lowest one at the end of the semester. You don't have to ask or explain.
+
+The first quiz is the exception. It has a due date like the rest, but it stays open afterward, since the first week is when people are still adding the class and getting set up.
+
+#### Emergencies and accommodations
+
+A serious illness, a family emergency, or anything else bigger than a busy week is not what this policy is for. DM me as early as you can, and we'll sort it out separately. If you have an accommodation from the Disability Services Office that covers deadlines, it applies as written in your accommodation letter.
 
 ### Policy on Incomplete Grades
 
@@ -334,7 +373,7 @@ There are 3 major projects to be completed in the semester.
 
 **About Project 2:** you'll build an app around a web API you choose, using the same pattern Lab 04 walks you through step by step with GIF Finder. The full spec comes out when the project is assigned.
 
-> **Update (October 2026):** This paragraph used to say Project 2 would build on your Lab 04 GIF Finder, with a different API as an option. I flipped that around. Lab 04 now hands you the GIF Finder search code and explains every line of it, which takes a lot of the load off. So Project 2 is where you take that same pattern and apply it to an API you pick. If you'd really rather extend your GIF Finder instead, talk to me first.
+If you'd rather extend your GIF Finder instead of starting something new, talk to me first.
 
 **Project Deliverables**: Projects 2 and 3 have multiple deliverables, not just a final submission:
 - **Proposal/Plan** - What you intend to build
@@ -406,7 +445,7 @@ Two kinds of work share this category, and both are **strategically front-loaded
 
 ### Study Guide Quizzes (5% of Grade)
 
-**New this semester.** Six short reading modules, each tied to a point in the course where the programming model changes noticeably. Guides 01 through 05 each have a companion video and a short quiz, so there are five quizzes in all. Guide 06 is reading only.
+Six short reading modules, each tied to a point in the course where the programming model changes noticeably. Guides 01 through 05 each have a companion video and a short quiz, so there are five quizzes in all. Guide 06 is reading only.
 
 **How it works:**
 
@@ -414,14 +453,14 @@ Two kinds of work share this category, and both are **strategically front-loaded
 - Take the quiz in MyCourses: multiple choice, auto-graded, and **you get 3 attempts, with your highest score counting**
 - Some questions ask you to run a snippet in DartPad and report what it printed, so keep a tab open
 
-**Deadlines are the night before we start that unit.** That's deliberate. The point is that you walk into class with the mental model already loaded, so we can spend class time on the interesting parts instead of fundamentals. A quiz taken after the class has happened doesn't do that for you.
+**They're due the night before we start that unit, and they close then.** That's deliberate. The point is that you walk into class with the mental model already loaded, so we can spend class time on the interesting parts instead of fundamentals. The first one is due at the end of Week 1, and it's the only one that stays open after its due date.
 
-**Why this is a small percentage:** it's meant to be a nudge, not a hurdle. You get three tries, your best one counts, and the questions follow the reading directly. Missing one won't hurt you. Skipping all five will.
+**Your lowest one gets dropped,** so missing one won't hurt you. This is a small part of your grade because it's meant to be a nudge, not a hurdle. You get three tries, your best one counts, and the questions follow the reading directly.
 
 | Guide | Topic | Read before |
 |:---|:---|:---|
 | 01 | Dart Fundamentals | Week 1 (this one is the Dart material itself) |
-| 02 | Dart to Flutter | Week 2A |
+| 02 | Dart to Flutter | Week 2 |
 | 03 | Static to Stateful | Week 4A |
 | 04 | External Data | Week 7B |
 | 05 | Navigation and State | Week 9B |
@@ -560,7 +599,7 @@ If you have a concern related to gender-based discrimination and/or harassment a
 
 **NTID Counseling and Academic Advising**  
 585-475-6400  
-[www.ntid.rit.edu/counselingdept](http://www.ntid.rit.edu/counselingdept)
+[www.rit.edu/ntid/caas](https://www.rit.edu/ntid/caas)
 
 **Center for Religious Life**  
 585-475-2137  
@@ -568,4 +607,4 @@ If you have a concern related to gender-based discrimination and/or harassment a
 
 ---
 
-*Last updated: Fall 2026 (2261). Rolled over 2026-08-09; Project 2 description updated 2026-10-07; add/drop and 'W' deadlines still marked TBD pending the registrar calendar.*
+*Last updated: Spring 2027 (2265), December 30, 2026.*

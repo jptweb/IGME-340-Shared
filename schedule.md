@@ -1,65 +1,69 @@
-# IGME-340 Fall 2026: Course Schedule
+# IGME-340 Spring 2027: Course Schedule
 
 ## Course Overview
-Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundational skills, and Weeks 6-15 are project-based. We focus on Android so everyone can take part, whatever computer you have. Class meets Tuesday and Thursday.
+Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundational skills, and Weeks 6-15 are project-based. We focus on Android so everyone can take part, whatever computer you have. Class meets Monday and Wednesday.
 
 **MyCourses has the official due dates.** If this page and MyCourses ever disagree, go with MyCourses and let me know.
 
 ### Important Dates
-- 08/25: First class (Tue, Week 1A)
-- 09/07: Labor Day (a Monday, so no effect on our class)
-- 10/12-10/13: October Break, **no class Tue 10/13** (Week 8A)
-- 11/25-11/27: Thanksgiving Break, **no class Thu 11/26** (Week 14B)
-- 12/03: Last 340 class (Thu, Week 15B)
-- 12/07: Last day of classes
-- 12/08: Reading Day
-- 12/09-12/11, 12/14-12/16: Final Exam Period
+- 01/11: First class (Mon, Week 1A)
+- 01/18: MLK Day, **no class** (Week 2A)
+- 03/08-03/12: Spring Break, **no class** (after Week 8)
+- 04/26: Last 340 class, and the last day of classes (Mon, Week 15A)
+- 04/27: Reading Day
+- 04/28-04/30, 05/03-05/05: Final Exam Period
 
 ---
 
 ## Week 1: Course Foundation & Dart Introduction
-**Aug 25 & 27**
+**Jan 11 & 13**
 
-### [Week 1A](weekly/1A.md) (Tuesday): Course Introduction
+### [Week 1A](weekly/1A.md) (Monday): Course Introduction
 - **Administrative:** Syllabus, grading structure (65% projects, 20% labs & exercises, 10% participation, 5% study guide quizzes)
 - **Platform Overview:** Multiplatform development concepts, why Flutter
 - **Dart Basics:** Variables, data types (int, double, String, bool), string interpolation
 - **Tools:** DartPad introduction for immediate practice
 
-### [Week 1B](weekly/1B.md) (Thursday): The Four Dart Things That Matter
+### [Week 1B](weekly/1B.md) (Wednesday): The Four Dart Things That Matter
 - **String interpolation:** `$` for a variable, `${}` for an expression
 - **Named and required parameters:** the big one, since every widget constructor uses them
 - **Null safety:** what `?` means, and the red squiggles it explains
 - **`const` vs `final`:** why the linter keeps asking for `const`
 - **Setup required:** none. Still DartPad, still nothing to install.
 
-**Assignments:** **sg01 quiz** (Dart Fundamentals) due Fri Aug 28 · [Lab 00](labs/lab-00-environment-setup.md) due Sun Sep 6 (low-pressure) · [Dart Exercises](exercises/README.md) due Wed Sep 9
+**Assignments:** **sg01 quiz** (Dart Fundamentals) due Fri Jan 15 · Orientation & Github Username Quiz due Sun Jan 17 · [Lab 00](labs/lab-00-environment-setup.md) due Sun Jan 24 (low-pressure) · [Dart Exercises](exercises/README.md) due Wed Jan 27
 
 **Also this week:** [get into Slack](documents/slack-setup.md). Not graded, but it is the fastest way to reach me and where extension requests go.
 
 ---
 
 ## Week 2: Flutter Development Environment
-**Sep 1 & 3**
+**Jan 20** (one class this week)
 
-### [Week 2A](weekly/2A.md): VS Code Setup & First Flutter App
+### Week 2A (Monday): No class, MLK Day
+
+### Week 2B (Wednesday): Your First Flutter App
+
+We have one class for these two sets of notes, so we'll do the most important parts of each together. The rest is there for you to read.
+
+**[2A notes](weekly/2A.md): Android setup and reading the starter app**
 - **Project Creation:** Command Palette, Flutter project templates, path requirements (no spaces!)
 - **Development Cycle:** Running apps, device selection (emulator/Chrome), hot reload/restart
 - **Architecture:** Widget tree introduction, StatelessWidget vs StatefulWidget, BuildContext
 - **Core Widgets:** MaterialApp, Scaffold, AppBar, basic structure
 
-### [Week 2B](weekly/2B.md): Development Tools & Debugging
+**[2B notes](weekly/2B.md): Shortcuts and your own app**
 - **VS Code Features:** Widget manipulation shortcuts (Cmd/Ctrl + Period), code extraction methods
 - **Debugging:** Breakpoints, debug console, Chrome DevTools integration
 - **Code Organization:** Extract Method, Extract Widget, Extract Local Variable
 - **Best Practices:** Trailing commas, auto-formatting, project management
 
-**Assignments:** **sg02 quiz** (Dart to Flutter) due Mon Aug 31, night before 2A · [Lab 00](labs/lab-00-environment-setup.md) due Sun Sep 6 · [Dart Exercises](exercises/README.md) due Wed Sep 9
+**Assignments:** **sg02 quiz** (Dart to Flutter) due Tue Jan 19, night before class · [Lab 00](labs/lab-00-environment-setup.md) due Sun Jan 24 · [Dart Exercises](exercises/README.md) due Wed Jan 27
 
 ---
 
 ## Week 3: Layout Fundamentals
-**Sep 8 & 10**
+**Jan 25 & 27**
 
 ### [Week 3A](weekly/3A.md): Basic Layout Widgets
 - **Container:** Sizing behavior, positioning, styling basics
@@ -74,12 +78,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Theme System:** ThemeData, ColorScheme.fromSeed, light/dark themes
 - **Global Styling:** App-wide button themes, text themes, accessing themes with Theme.of(context)
 
-**Assignments:** [Lab 01](labs/lab-01-layout-basics.md) (Layout Basics), [Lab 02](labs/lab-02-themes-and-buttons.md) (Buttons & Themes)
+**Assignments:** [Lab 01](labs/lab-01-layout-basics.md) (Layout Basics) due Sun Jan 31 · **sg03 quiz** (Static to Stateful) due Sun Jan 31, night before 4A · [Lab 02](labs/lab-02-themes-and-buttons.md) (Buttons & Themes) due Sun Feb 7
 
 ---
 
 ## Week 4: Interactive Elements & Assets
-**Sep 15 & 17**
+**Feb 1 & 3**
 
 ### [Week 4A](weekly/4A.md): State Management & Styling
 - **Project 1 Launch:** Design to Spec (Minecraft theme) introduction
@@ -95,12 +99,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Dialog Boxes:** showDialog(), AlertDialog, barrierDismissible, Navigator.pop()
 - **iOS Styling:** CupertinoAlertDialog for platform-specific design
 
-**Major Project:** Project 1 - Design to Spec
+**Major Project:** Project 1 - Design to Spec, due Sun Feb 21
 
 ---
 
 ## Week 5: Advanced UI Components
-**Sep 22 & 24**
+**Feb 8 & 10**
 
 ### [Week 5A](weekly/5A.md): Stack & Communication Widgets
 - **Stack Widget:** Overlaying widgets, positioning with Positioned
@@ -118,7 +122,7 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 ---
 
 ## Week 6: User Input & Forms
-**Sep 29 & Oct 1**
+**Feb 15 & 17**
 
 ### [Week 6A](weekly/6A.md): DropdownList & TextFields
 - **DropdownButton:** DropdownMenuItem, selection handling, dynamic options with .map()
@@ -134,14 +138,14 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **CheckBox Widgets:** Basic checkboxes, CheckboxListTile, tri-state checkboxes
 - **ListView:** Basic ListView, ListView.builder for dynamic content, ListTile widgets
 
-**Assignments:** [Lab 03](labs/lab-03-textfields-dropdownbuttons.md) (TextFields & Dropdowns)
+**Assignments:** Project 1 due Sun Feb 21 · [Lab 03](labs/lab-03-textfields-dropdownbuttons.md) (TextFields & Dropdowns) due Sun Feb 28
 
 ---
 
 ## Week 7: Better Forms, Then External Data
-**Oct 6 & 8**
+**Feb 22 & 24**
 
-### [Week 7A](weekly/7A.md) (Tuesday): Advanced TextFields & Focus
+### [Week 7A](weekly/7A.md) (Monday): Advanced TextFields & Focus
 - **Clear Buttons:** An `IconButton` in `suffixIcon` that calls `controller.clear()`
 - **Focus Management:** FocusNode, `requestFocus()`, and `onEditingComplete` to fix the Next-button bug that clear buttons cause
 - **Keyboard Handling:** Three ways to dismiss the keyboard (on Submit, `onTapOutside`, app-wide `GestureDetector`), plus SingleChildScrollView so it can't cover your fields
@@ -149,7 +153,7 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Quick Expanded:** Filling leftover space in a Row, and the TextField-in-a-Row crash it fixes
 - **Lab time:** [Lab 03](labs/lab-03-textfields-dropdownbuttons.md). Its clear buttons and all three bonus items come from today.
 
-### [Week 7B](weekly/7B.md) (Thursday): Asynchronous Programming & HTTP Requests
+### [Week 7B](weekly/7B.md) (Wednesday): Asynchronous Programming & HTTP Requests
 - **Warm-up (optional, ungraded):** [dart-03: Maps](exercises/dart-03-Maps.md) and [dart-07: Async](exercises/dart-07-Async.md), held back from the Week 1 bundle for exactly this unit
 - **API Testing:** Hoppscotch, before writing any code
 - **API Integration:** HTTP package, GET/POST requests, authentication with Bearer tokens
@@ -158,28 +162,34 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **ListView.Builder:** Dynamically generating lists from API data
 - **State Management:** Using setState() to update UI after async operations
 
-**Assignments:** [Lab 04](labs/lab-04-gif-finder.md) (Gif Finder) is introduced
+**Assignments:** **sg04 quiz** (External Data) due Tue Feb 23, night before 7B · Lab 03 due Sun Feb 28 · [Lab 04](labs/lab-04-gif-finder.md) (Gif Finder) is introduced
 
 ---
 
-## Week 8: October Break + Giphy & GridView
-**Oct 13 (🔴 break) & Oct 15**
+## Week 8: GridView & Project 2 Kickoff
+**Mar 1 & 3**
 
-### Week 8A (Tuesday): 🔴 No class, October Break (Oct 12-13)
+### Week 8A (Monday): Open class
+I'll announce the plan for this one closer to the date.
 
-### [Week 8B](weekly/8B.md) (Thursday): GridView with Real Images + Project 2 Kickoff
+### [Week 8B](weekly/8B.md) (Wednesday): GridView with Real Images + Project 2 Kickoff
 - **Project 2:** kickoff, picking an API, what the proposal needs
 - **GridView:** GridView.count, GridView.builder, SliverGridDelegate
 - **Images in a grid:** `fit:` (cover, contain, fill) and `childAspectRatio`
 - **GridTile:** a label bar over each photo with GridTileBar
 - **Tap for details:** GestureDetector and a showDialog popup (P2's teaser rule)
 
-**Assignments:** [Lab 04](labs/lab-04-gif-finder.md) (GIF Finder) due Mon Oct 19
+**Assignments:** keep working on [Lab 04](labs/lab-04-gif-finder.md) (GIF Finder), due Wed Mar 17. Nothing is due over break.
+
+---
+
+## Spring Break: Mar 8-12
+**No classes.**
 
 ---
 
 ## Week 9: Data Persistence & Navigation Fundamentals
-**Oct 20 & 22**
+**Mar 15 & 17**
 
 ### [Week 9A](weekly/9A.md): Data Storage & External Integration
 - **Data Persistence:** shared_preferences package for local storage
@@ -193,12 +203,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Data Passing:** Route arguments, ModalRoute.of(context) for data retrieval
 - **Navigation Methods:** push, pushReplacement, pop patterns
 
-**Project 2 Proposal Due mid week**
+**Assignments:** **sg05 quiz** (Navigation and State) due Tue Mar 16, night before 9B · [Lab 04](labs/lab-04-gif-finder.md) (GIF Finder) due Wed Mar 17 · **Project 2 Proposal** due Fri Mar 19
 
 ---
 
 ## Week 10: Advanced Navigation & State Management
-**Oct 27 & 29**
+**Mar 22 & 24**
 
 ### [Week 10A](weekly/10A.md): GoRouter & Provider Pattern
 - **GoRouter Package:** Navigation 2.0, URL-style routing with parameters
@@ -215,12 +225,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Loading and Error State:** `isLoading` and `errorMessage` owned by the provider
 - **Detail Dialog:** one model object reused in the list and the popup
 
-**Project 2 Prototype App Due**
+**Project 2 Prototype App** due Mon Mar 29
 
 ---
 
 ## Week 11: Navigation UI & Game Development Introduction
-**Nov 3 & 5**
+**Mar 29 & 31**
 
 ### [Week 11A](weekly/11A.md): Project 3 Kickoff + Navigation UI Components
 - **Project 3 Overview:** Roll Your Own requirements, past projects, and the proposal
@@ -236,12 +246,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Input Handling:** PanDetector, TapCallbacks, JoystickComponent
 - **Game Architecture:** Component-based design, mixins for behaviors
 
-**Project 2 Final App Due**
+**Project 2 Final App** due Sun Apr 4
 
 ---
 
 ## Week 12: Game Development & Audio
-**Nov 10 & 12**
+**Apr 5 & 7**
 
 ### [Week 12A](weekly/12A.md): Game UI Integration
 - **Flame Overlays:** UI layers on top of game canvas, overlay management
@@ -257,12 +267,12 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Audio Context:** Preventing channel conflicts, multiple audio streams
 - **Memory Management:** Proper disposal of audio players and providers
 
-**Project 3 Proposal Due** (Thursday)
+**Project 3 Proposal** due Tue Apr 6
 
 ---
 
 ## Week 13: Lifecycle & Production Prep
-**Nov 17 & 19**
+**Apr 12 & 14**
 
 ### [Week 13A](weekly/13A.md): Application Lifecycle & Complex Navigation
 - **Application Lifecycle:** WidgetsBindingObserver, AppLifecycleState handling
@@ -278,35 +288,31 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 - **Platform Requirements:** Icon sizes, adaptive icons for Android
 - **Asset Tools:** easyappicon.com for quick icon generation
 
-**Project 3 Prototype App Due** (end of the week)
-
 ---
 
-## Week 14: Camera + Thanksgiving
-**Nov 24 & Nov 26 (🔴)**
+## Week 14: Camera & Responsive Design
+**Apr 19 & 21**
 
-### [Week 14A](weekly/14A.md) (Tuesday): Camera & Image Picker
+### [Week 14A](weekly/14A.md) (Monday): Camera & Image Picker
 - **image_picker Package:** Taking photos, recording video, selecting from gallery
 - **Android Emulator Setup:** Virtual Scene mode, webcam passthrough, walking around the virtual environment
 - **Platform Configuration:** iOS permissions (Info.plist), Android setup
 - **Course Evaluations:** https://rit.smartevals.com/
 - **Lab Time:** Project 3 work session
 
-### Week 14B (Thursday): 🔴 No class, Thanksgiving (Nov 25-27)
-
----
-
-## Week 15: Responsive Design + Final Class
-**Dec 1 & 3**
-
-> **Finding the notes:** Thanksgiving pushed the last two lessons back one class, so they keep their original file names. Tuesday's notes are [14B](weekly/14B.md) and Thursday's are [15A](weekly/15A.md). MyCourses uses the same names inside the Week 15 module.
-
-### Week 15A (Tuesday): Responsive Design & Publishing Overview ([notes: 14B](weekly/14B.md))
+### [Week 14B](weekly/14B.md) (Wednesday): Responsive Design & Publishing Overview
 - **Responsive Design:** MediaQuery.sizeOf(), LayoutBuilder, Flutter's equivalents to CSS media queries
 - **Publishing Overview:** Brief look at Google Play Store and Apple App Store processes; quick `flutter build web` deploy demo
 - **Lab Time:** Project 3 work session, Q&A
 
-### Week 15B (Thursday): Final Class, Polish Packages + Wrap-up ([notes: 15A](weekly/15A.md))
+**Project 3 Prototype App** due Tue Apr 20
+
+---
+
+## Week 15: Final Class
+**Apr 26**
+
+### [Week 15A](weekly/15A.md) (Monday): Polish Packages + Wrap-up
 - **Look how far you've come:** brief retrospective
 - **Polish-package tour (drop-in, no architecture changes):** flutter_animate, skeletonizer, lottie, confetti, share_plus
 - **Sample app:** [github.com/jptweb/flutter-polish-sample-app](https://github.com/jptweb/flutter-polish-sample-app). Clone it and take whatever fits Project 3.
@@ -315,11 +321,11 @@ Multi-platform development with Flutter and Dart. Weeks 1-5 build the foundation
 
 ---
 
-## Finals Week: Dec 9-11, 14-16
-**No final exam.** Our exam slot is **Tue Dec 15, 10:45 AM-1:15 PM, on Zoom**.
+## Finals Week: Apr 28-30, May 3-5
+**No final exam.** Our exam slot is **Fri Apr 30, 1:30-4:00 PM**.
 
-- **Project 3 Final App, Documentation & Video:** due **Mon Dec 14, 11:59 PM**, no late submissions
-- **Optional Project 3 showcase (Tue Dec 15):** quick demos on Zoom, 3 bonus points toward any one project. Details: [Final Exam Presentations](documents/final-exam-presentations.md)
+- **Project 3 Final App, Documentation & Video:** due **Thu Apr 29, 11:59 PM**, no late submissions
+- **Optional Project 3 showcase (Fri Apr 30):** quick demos, 3 bonus points toward any one project. Details: [Final Exam Presentations](documents/final-exam-presentations.md)
 
 ---
 

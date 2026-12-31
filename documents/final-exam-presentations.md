@@ -1,4 +1,4 @@
-# Final Exam Presentations: Fall 2026
+# Final Exam Presentations: Spring 2027
 
 ## There Is No Final Exam
 
@@ -8,15 +8,15 @@ There's no final exam in this course, so there's nothing to study for. RIT gives
 
 ## When & Where
 
-- **Date:** Tuesday, December 15
-- **Time:** 10:45 AM to 1:15 PM
-- **Where:** Zoom: **[join the meeting](https://rit.zoom.us/j/98639012367)**. A lot of you head home as soon as classes end, so join from wherever you are.
+- **Date:** Friday, April 30
+- **Time:** 1:30 PM to 4:00 PM
+- **Where:** I'll announce this before the end of the semester.
 
 ---
 
 ## What This Is
 
-An **optional** showcase. Project 3 is due Monday, December 14, so by the 15th you're showing finished work. Come show your app off, get a small bonus, and see what your classmates built. If you don't come, you lose nothing.
+An **optional** showcase. Project 3 is due Thursday, April 29, so by Friday you're showing finished work. Come show your app off, get a small bonus, and see what your classmates built. If you don't come, you lose nothing.
 
 It's also good practice talking about your own work, which you'll do a lot of in interviews and on teams.
 
@@ -40,10 +40,10 @@ Present and you earn **3 bonus points** that can be applied to **any one project
 
 - Brief, informal demos: a few minutes each, no slides required
 - Show the app, walk through what you built, what worked, and what was tricky
-- Questions from anyone on the call
+- Questions from anyone there
 
 ---
 
 ## Reminder
 
-This bonus does **not** change Project 3 deliverables or the due date. Your final submission (app + documentation + video) is due **Monday, December 14 at 11:59 PM**, whether or not you present. **It can't be accepted late:** it's the end of the semester and final grades are due right after.
+This bonus does **not** change Project 3 deliverables or the due date. Your final submission (app + documentation + video) is due **Thursday, April 29 at 11:59 PM**, whether or not you present. **It can't be accepted late:** it's the end of the semester and final grades are due right after.

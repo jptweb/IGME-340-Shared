@@ -16,20 +16,16 @@ Each guide includes reference guide links and a **Check Yourself** section.
 **About guide 06.** It's reading only: no video and no quiz. It's short, and still worth reading
 before Week 11B.
 
-~~There will be one more study guide with a quiz later in the semester, a catch-all for useful
-topics we don't have much class time for, like publishing your app.~~ **Removed:** that extra
-guide was cut, so there is no guide 07. The quizzes are guides 01 through 05.
-
 ## How study guides are graded
 
 The study guides are worth **5% of your grade**, through five short quizzes in MyCourses (guides 01–05).
 
 - **Multiple choice, auto-graded.** One quiz per guide, except 06.
 - **Three attempts, and your highest score counts.** The point is that you end up knowing the material, not that I catch you on a first attempt.
-- **Small stake by design.** 5% across five quizzes. Missing one isn't a crisis; skipping all five is.
+- **Small stake by design.** 5% across five quizzes. Your lowest one gets dropped, so missing one won't hurt you.
 - **Some questions ask you to run code.** "Paste this into DartPad and tell me what it prints." Keep a tab open.
 
-**Deadlines: the night before we start that unit.** The quiz is there so you arrive with the mental model already loaded, which lets class time go to the interesting parts instead of fundamentals. A quiz you take after the class has already happened doesn't do that for you.
+**Deadlines: the night before we start that unit, and the quiz closes then.** The quiz is there so you arrive with the mental model already loaded, which lets class time go to the interesting parts instead of fundamentals. The first one is the exception. It's due at the end of Week 1, but it stays open after that.
 
 The **Check Yourself** list inside each guide is *not* the quiz and isn't submitted. It's a readiness check. Work through it and the quiz is straightforward.
 
